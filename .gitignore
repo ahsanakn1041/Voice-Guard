@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Environment and secrets
+.env
+*.env.local
+
+# Data and models (never commit datasets, audio or weights)
+data/
+*.wav
+*.mp3
+*.flac
+*.pt
+*.pth
+*.ckpt
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
